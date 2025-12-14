@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanaka's Portfolio | AI Engineer Candidate</title>
+    <!-- Tailwind CSS CDN (レスポンシブデザインに使用) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome CDN (アイコン使用) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* モダンなデザイン設定（モノトーン＋アクセントブルー） */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb; /* Light Gray Background */
+            color: #1f2937; /* Dark Gray Text */
+        }
+        .header-bg {
+            background-color: #ffffff; /* White Header */
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .accent-color {
+            color: #3b82f6; /* Bright Blue Accent */
+        }
+        .shadow-modern {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        /* ガクチカのハイライトスタイル */
+        .gaku-chika-container {
+            border-left: 5px solid #3b82f6;
+            background-color: #ffffff;
+            transition: all 0.3s ease;
+        }
+        .gaku-chika-container:hover {
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.1), 0 4px 6px -2px rgba(59, 130, 246, 0.05);
+        }
+        .star-section {
+            padding: 1rem 0;
+            border-bottom: 1px dashed #e5e7eb;
+        }
+        .star-section:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- ヘッダー -->
+    <header class="header-bg p-4 sticky top-0 z-10 shadow-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold accent-color">My Portfolio</h1>
+            <nav class="hidden md:block">
+                <a href="#about" class="mx-3 text-gray-600 hover:text-blue-500 transition duration-300">About</a>
+                <a href="#gaku-chika" class="mx-3 text-gray-600 hover:text-blue-500 transition duration-300">Gaku-Chika</a>
+                <a href="#projects" class="mx-3 text-gray-600 hover:text-blue-500 transition duration-300">Projects</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- 自己紹介セクション -->
+        <section id="about" class="my-10 bg-white p-6 md:p-10 rounded-xl shadow-modern border border-gray-100">
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-10">
+                <!-- アイコン/画像代替 -->
+                <div class="w-24 h-24 md:w-32 md:h-32 bg-gray-100 accent-color rounded-full flex items-center justify-center border-4 border-blue-300">
+                    <i class="fas fa-terminal text-5xl md:text-6xl"></i>
+                </div>
+                
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">田中 (Tanaka)</h2>
+                    <p class="text-xl accent-color font-semibold mb-4">日本大学 理工学部 応用情報工学科 1年</p>
+                    <p class="text-gray-600">
+                        趣味はプログラミングとゲーム。将来はAIエンジニアを目指し、自律的な問題解決能力を磨いています。技術革新を通じて社会に貢献できるよう、日々新しい知識を吸収しています。
+                    </p>
+                    <div class="mt-4 flex space-x-4 text-gray-500">
+                        <span class="text-sm font-medium">Skills & Interests:</span>
+                        <i class="fab fa-python text-xl hover:text-blue-500 transition" title="Python"></i>
+                        <i class="fas fa-gamepad text-xl hover:text-blue-500 transition" title="Game"></i>
+                        <i class="fas fa-brain text-xl hover:text-blue-500 transition" title="AI/Machine Learning"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ガクチカセクション -->
+        <section id="gaku-chika" class="my-10">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-700 border-b-2 border-gray-300 pb-2">
+                <i class="fas fa-running accent-color mr-2"></i>学生時代に主体的に取り組んだこと
+            </h2>
+            
+            <div class="gaku-chika-container p-6 md:p-8 rounded-xl shadow-modern">
+                <p class="mb-4 text-gray-600 font-medium">
+                    高校時代の陸上部での経験から、目標達成には「問題の特定」と「それを乗り越えるための自己管理能力、すなわち主体的な実行力」が不可欠であることを深く学びました。
+                </p>
+
+                <!-- STAR法の詳細 -->
+                <div class="border-t pt-4 mt-4 text-sm text-gray-700">
+                    <div class="star-section">
+                        <span class="font-bold accent-color mr-2">S/C (状況・課題):</span>
+                        <p class="inline">高校時代、陸上部の中距離選手として活動しましたが、度重なる怪我と体調管理不足による記録の停滞が**困難**でした。私は、受け身の姿勢を改め**「自律的な選手」**になる必要性を感じました。</p>
+                    </div>
+
+                    <div class="star-section">
+                        <span class="font-bold accent-color mr-2">A (行動):</span>
+                        <p class="inline">**私は**、この状況を打破するため、３つの習慣を確立しました。まず専門書を参考に、怪我の部位に合わせたストレッチをルーティン化しました。次に、回復を最優先に考え、毎日23時就寝を徹底して睡眠の質を向上させ、さらに栄養士のアドバイスを元に体づくりに最適な食事メニューに切り替えました。</p>
+                    </div>
+
+                    <div class="star-section">
+                        <span class="font-bold accent-color mr-2">R (結果・学び):</span>
+                        <p class="inline">その結果、最後の大会で自己記録を**3秒**大幅に短縮し、有終の美を飾れました。この経験から、「主体的な実行力」が不可欠であることを深く学びました。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- プロジェクト/スキルセクション（ダミー） -->
+        <section id="projects" class="my-10">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-700 border-b-2 border-gray-300 pb-2">
+                <i class="fas fa-code accent-color mr-2"></i>Projects & Skills
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-modern">
+                    <h3 class="font-semibold text-lg accent-color mb-2">AI Implementation</h3>
+                    <p class="text-gray-600 text-sm">Python/TensorFlowを用いた機械学習モデルの基礎実装経験。データ前処理能力。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-modern">
+                    <h3 class="font-semibold text-lg accent-color mb-2">Web Fundamentals</h3>
+                    <p class="text-gray-600 text-sm">HTML5, CSS3 (Tailwind CSS), JavaScriptによるレスポンシブなWebページ設計。</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-modern">
+                    <h3 class="font-semibold text-lg accent-color mb-2">Problem Solving</h3>
+                    <p class="text-gray-600 text-sm">論理的思考と分析に基づき、課題の本質を見抜く力。チームでの調整経験あり。</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white p-4 mt-10">
+        <div class="container mx-auto text-center text-sm">
+            <p>&copy; 2024 Tanaka's Portfolio. Powered by Passion & Code.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
